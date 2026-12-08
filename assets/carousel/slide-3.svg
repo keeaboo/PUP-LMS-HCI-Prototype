@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMid slice">
+<!-- PLACEHOLDER IMAGE 3: replace this file (or change the src in index.html) with your own banner. Recommended size: 1200 x 300 -->
+<defs><pattern id="p" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="40" height="40" fill="#f8f3e4"/><rect width="20" height="40" fill="#efe5c6"/></pattern></defs>
+<rect width="1200" height="300" fill="url(#p)"/>
+<rect x="16" y="16" rx="4" width="230" height="30" fill="#fff" opacity=".9"/>
+<text x="28" y="37" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#8a0c18">PLACEHOLDER IMAGE 3 OF 3</text>
+</svg>
